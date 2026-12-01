@@ -1,4 +1,4 @@
-ucapi-framework>=1.9.8
-ucapi>=0.7.0
+ucapi-framework>=1.10.0
+ucapi>=0.8.0
 aiostreammagic>=2.13.2
 aiohttp>=3.9.0

@@ -10,6 +10,7 @@ from ucapi_framework import BaseIntegrationDriver
 from uc_intg_cambridge_audio.config import CambridgeConfig
 from uc_intg_cambridge_audio.device import CambridgeDevice
 from uc_intg_cambridge_audio.media_player import CambridgeMediaPlayer
+from uc_intg_cambridge_audio.number import create_numbers
 from uc_intg_cambridge_audio.remote import CambridgeRemote
 from uc_intg_cambridge_audio.select import create_selects
 from uc_intg_cambridge_audio.sensor import create_sensors
@@ -26,6 +27,7 @@ class CambridgeDriver(BaseIntegrationDriver[CambridgeDevice, CambridgeConfig]):
                 create_sensors,
                 create_selects,
                 create_switches,
+                create_numbers,
             ],
             driver_id="cambridge_audio",
         )

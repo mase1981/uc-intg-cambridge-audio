@@ -52,6 +52,10 @@ Source, audio output, display brightness, control bus mode, standby mode, EQ pre
 
 Pre-amp mode, equalizer, room correction and early firmware updates.
 
+### 🔢 **Numbers**
+
+Balance, room correction intensity and volume limit as sliders (requires Remote firmware 2.14.0 or newer). Only created for units that support them.
+
 ### 🔌 **Multi-Device Support**
 
 Run setup again to add another device. Each device gets its own full set of entities.
